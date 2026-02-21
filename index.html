@@ -15,11 +15,18 @@
         }
 
         @media print {
-            body { background-color: white; }
+            body { 
+                background-color: white; 
+                padding: 0 !important;
+            }
             .no-print { display: none; }
             .print-shadow-none { box-shadow: none !important; }
-            .page-break { page-break-before: always; }
-            @page { margin: 1cm; }
+            .print-no-rounded { border-radius: 0 !important; }
+            @page { 
+                margin: 0.6cm; 
+                size: A4;
+            }
+            .max-w-5xl { max-width: 100% !important; }
         }
 
         .gradient-sidebar {
@@ -27,75 +34,68 @@
         }
     </style>
 </head>
-<body class="p-4 md:p-10">
+<body class="p-2 md:p-6">
 
-    <!-- Botón de impresión (solo visible en web) -->
-    <div class="max-w-5xl mx-auto mb-6 flex justify-end no-print">
-        <button onclick="window.print()" class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-2 rounded-lg font-medium transition-all shadow-lg flex items-center gap-2">
-            <i class="fas fa-print"></i> Guardar como PDF / Imprimir
-        </button>
-    </div>
-
-    <div class="max-w-5xl mx-auto bg-white shadow-2xl rounded-xl overflow-hidden flex flex-col md:flex-row print-shadow-none">
+    <div class="max-w-5xl mx-auto bg-white shadow-2xl rounded-xl overflow-hidden flex flex-col md:flex-row print-shadow-none print-no-rounded">
         
         <!-- Sidebar Izquierda -->
-        <aside class="w-full md:w-1/3 gradient-sidebar text-white p-8">
-            <div class="text-center mb-10">
-                <h1 class="text-3xl font-bold tracking-tight mb-2 uppercase">Enzo Román</h1>
-                <p class="text-indigo-300 font-semibold uppercase tracking-widest text-xs mb-1">Licenciado en Pedagogía</p>
-                <p class="text-indigo-400 font-medium uppercase tracking-widest text-[10px]">Gestión Cultural • Docente • Programador</p>
+        <aside class="w-full md:w-1/3 gradient-sidebar text-white p-6">
+            <div class="text-center mb-6">
+                <h1 class="text-2xl font-bold tracking-tight mb-1 uppercase text-white">Enzo Román</h1>
+                <p class="text-indigo-300 font-semibold uppercase tracking-widest text-[10px] mb-1">Licenciado en Pedagogía</p>
+                <p class="text-indigo-400 font-medium uppercase tracking-widest text-[9px]">Gestión Cultural • Docente • Programador</p>
             </div>
 
-            <section class="mb-8">
-                <h2 class="text-xs font-bold text-indigo-400 uppercase tracking-widest mb-4 border-b border-slate-700 pb-1 italic">Contacto</h2>
-                <ul class="space-y-4 text-sm">
+            <section class="mb-6">
+                <h2 class="text-[10px] font-bold text-indigo-400 uppercase tracking-widest mb-3 border-b border-slate-700 pb-1 italic">Contacto</h2>
+                <ul class="space-y-3 text-sm text-slate-200">
                     <li class="flex items-start gap-3">
-                        <i class="fas fa-map-marker-alt text-indigo-400 w-5 mt-1"></i>
+                        <i class="fas fa-map-marker-alt text-indigo-400 w-4 mt-1 text-xs"></i>
                         <div>
-                            <span>Artigas, Uruguay</span><br>
-                            <span class="text-[10px] text-indigo-300 italic">Disponibilidad de traslado nacional</span>
+                            <span class="text-xs">Artigas, Uruguay</span><br>
+                            <span class="text-[9px] text-indigo-300 italic">Disponibilidad de traslado nacional</span>
                         </div>
                     </li>
                     <li class="flex items-center gap-3">
-                        <i class="fas fa-phone text-indigo-400 w-5"></i>
-                        <span>091 619 677</span>
+                        <i class="fas fa-phone text-indigo-400 w-4 text-xs"></i>
+                        <span class="text-xs">091 619 677</span>
                     </li>
                     <li class="flex items-center gap-3">
-                        <i class="fas fa-envelope text-indigo-400 w-5"></i>
-                        <span class="break-all text-xs">enzoromanal@gmail.com</span>
+                        <i class="fas fa-envelope text-indigo-400 w-4 text-xs"></i>
+                        <span class="break-all text-[10px]">enzoromanal@gmail.com</span>
                     </li>
                     <li class="flex items-center gap-3">
-                        <i class="fas fa-globe text-indigo-400 w-5"></i>
-                        <span>erdevs.com</span>
+                        <i class="fas fa-globe text-indigo-400 w-4 text-xs"></i>
+                        <span class="text-xs">erdevs.com</span>
                     </li>
                 </ul>
             </section>
 
-            <section class="mb-8">
-                <h2 class="text-xs font-bold text-indigo-400 uppercase tracking-widest mb-4 border-b border-slate-700 pb-1 italic">Idiomas</h2>
-                <div class="space-y-3">
+            <section class="mb-6">
+                <h2 class="text-[10px] font-bold text-indigo-400 uppercase tracking-widest mb-3 border-b border-slate-700 pb-1 italic">Idiomas</h2>
+                <div class="space-y-2 text-slate-200">
                     <div>
-                        <div class="flex justify-between text-sm mb-1">
+                        <div class="flex justify-between text-xs mb-1">
                             <span>Español</span>
-                            <span class="text-indigo-300 text-xs">Nativo</span>
+                            <span class="text-indigo-300 text-[9px]">Nativo</span>
                         </div>
                         <div class="w-full bg-slate-800 h-1 rounded-full">
                             <div class="bg-indigo-400 h-full w-[100%]"></div>
                         </div>
                     </div>
                     <div>
-                        <div class="flex justify-between text-sm mb-1">
+                        <div class="flex justify-between text-xs mb-1">
                             <span>Portugués</span>
-                            <span class="text-indigo-300 text-xs">Avanzado</span>
+                            <span class="text-indigo-300 text-[9px]">Avanzado</span>
                         </div>
                         <div class="w-full bg-slate-800 h-1 rounded-full">
                             <div class="bg-indigo-400 h-full w-[85%]"></div>
                         </div>
                     </div>
                     <div>
-                        <div class="flex justify-between text-sm mb-1">
+                        <div class="flex justify-between text-xs mb-1">
                             <span>Inglés</span>
-                            <span class="text-indigo-300 text-xs">Nivel A1</span>
+                            <span class="text-indigo-300 text-[9px]">Nivel A1</span>
                         </div>
                         <div class="w-full bg-slate-800 h-1 rounded-full">
                             <div class="bg-indigo-400 h-full w-[25%]"></div>
@@ -104,21 +104,20 @@
                 </div>
             </section>
 
-            <section class="mb-8">
-                <h2 class="text-xs font-bold text-indigo-400 uppercase tracking-widest mb-4 border-b border-slate-700 pb-1 italic">Software & Tech</h2>
-                <div class="flex flex-wrap gap-2">
-                    <span class="bg-slate-800 px-2 py-1 rounded text-[10px]">Python</span>
-                    <span class="bg-slate-800 px-2 py-1 rounded text-[10px]">JavaScript</span>
-                    <span class="bg-slate-800 px-2 py-1 rounded text-[10px]">Manejo de CRM</span>
-                    <span class="bg-slate-800 px-2 py-1 rounded text-[10px]">Herramientas IA</span>
-                    <span class="bg-slate-800 px-2 py-1 rounded text-[10px]">Gestión de Datos</span>
-                    <span class="bg-slate-800 px-2 py-1 rounded text-[10px]">Figma</span>
+            <section class="mb-6">
+                <h2 class="text-[10px] font-bold text-indigo-400 uppercase tracking-widest mb-3 border-b border-slate-700 pb-1 italic">Software & Tech</h2>
+                <div class="flex flex-wrap gap-1.5">
+                    <span class="bg-slate-800 px-2 py-0.5 rounded text-[9px]">Python</span>
+                    <span class="bg-slate-800 px-2 py-0.5 rounded text-[9px]">JavaScript</span>
+                    <span class="bg-slate-800 px-2 py-0.5 rounded text-[9px]">HTML/CSS</span>
+                    <span class="bg-slate-800 px-2 py-0.5 rounded text-[9px]">Herramientas IA</span>
+                    <span class="bg-slate-800 px-2 py-0.5 rounded text-[9px]">Figma</span>
                 </div>
             </section>
 
             <section>
-                <h2 class="text-xs font-bold text-indigo-400 uppercase tracking-widest mb-4 border-b border-slate-700 pb-1 italic">Referencias</h2>
-                <div class="text-[10px] space-y-4 text-slate-400">
+                <h2 class="text-[10px] font-bold text-indigo-400 uppercase tracking-widest mb-3 border-b border-slate-700 pb-1 italic">Referencias</h2>
+                <div class="text-[9px] space-y-3 text-slate-400">
                     <div>
                         <p class="font-bold text-white uppercase">Ximena Márquez</p>
                         <p>Abogada - 092 382 634</p>
@@ -132,97 +131,97 @@
         </aside>
 
         <!-- Contenido Principal -->
-        <main class="flex-1 p-8 md:p-12 text-slate-800 bg-white">
+        <main class="flex-1 p-6 md:p-8 text-slate-800 bg-white">
             
             <!-- Perfil -->
-            <section class="mb-10">
-                <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2 mb-3">
-                    <i class="fas fa-id-card text-indigo-600"></i> Perfil Profesional
+            <section class="mb-6">
+                <h3 class="text-md font-bold text-slate-900 flex items-center gap-2 mb-2">
+                    <i class="fas fa-id-card text-indigo-600 text-sm"></i> Perfil Profesional
                 </h3>
-                <p class="leading-relaxed text-slate-600 text-sm text-justify">
-                    <strong>Licenciado en Pedagogía</strong> y <strong>Profesor de Historia</strong> con una sólida especialización en gestión cultural, patrimonio y entornos digitales. Mi formación académica me permite integrar el análisis histórico y el desarrollo de contenidos culturales con herramientas tecnológicas de vanguardia (IA, desarrollo web). Poseo capacidades destacadas para el liderazgo de equipos, la comunicación estratégica y la atención al público. Busco aplicar mi polivalencia en sectores dinámicos como el <strong>turismo cultural</strong>, la gestión de proyectos tecnológicos o la administración, con total disposición para residir en otros departamentos del país.
+                <p class="leading-relaxed text-slate-600 text-[12.5px] text-justify">
+                    <strong>Licenciado en Pedagogía</strong> y <strong>Profesor de Historia</strong> con especialización en gestión cultural y entornos digitales. Mi perfil combina el análisis histórico y el desarrollo de contenidos con tecnologías de vanguardia (IA, desarrollo web). Poseo capacidades destacadas para el liderazgo de equipos, comunicación estratégica y atención al público. Busco aplicar mi polivalencia en sectores dinámicos como el <strong>turismo cultural</strong>, proyectos tecnológicos o administración, con total disponibilidad para residir en otros departamentos del país.
                 </p>
             </section>
 
             <!-- Experiencia -->
-            <section class="mb-10">
-                <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2 mb-6">
-                    <i class="fas fa-briefcase text-indigo-600"></i> Experiencia & Proyectos
+            <section class="mb-6">
+                <h3 class="text-md font-bold text-slate-900 flex items-center gap-2 mb-4">
+                    <i class="fas fa-briefcase text-indigo-600 text-sm"></i> Experiencia Profesional
                 </h3>
-                <div class="space-y-6">
-                    <div class="relative pl-6 border-l-2 border-slate-100">
+                <div class="space-y-4">
+                    <div class="relative pl-5 border-l-2 border-slate-100">
                         <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-indigo-600 border-2 border-white"></div>
-                        <div class="flex justify-between items-start mb-1">
-                            <h4 class="font-bold text-slate-800">Docente de Ciencias de la Computación</h4>
-                            <span class="text-[10px] font-bold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded uppercase">Actualidad</span>
+                        <div class="flex justify-between items-start mb-0.5">
+                            <h4 class="font-bold text-slate-800 text-sm">Ciencias de la Computación & Técnicas Inf.</h4>
+                            <span class="text-[9px] font-bold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded">UTU / Secundaria</span>
                         </div>
-                        <p class="text-xs font-medium text-slate-500 mb-2 italic">Liceo Tacuabé - Artigas</p>
-                        <ul class="list-disc list-inside text-xs text-slate-600 space-y-1">
-                            <li>Gestión y coordinación de proyectos técnicos basados en IA y Robótica.</li>
-                            <li>Administración de plataformas y desarrollo de soluciones web interactivas.</li>
-                            <li>Liderazgo de grupos y gestión de objetivos bajo entornos dinámicos.</li>
+                        <p class="text-[11px] font-medium text-slate-500 mb-1 italic text-indigo-600 uppercase tracking-tighter">Artigas • Actualidad</p>
+                        <ul class="list-disc list-inside text-[11.5px] text-slate-600 space-y-0.5">
+                            <li>Docencia en <strong>Técnicas Informáticas</strong> (UTU Artigas): Game Maker, Roblox Studio.</li>
+                            <li>Gestión técnica de proyectos basados en <strong>IA Generativa</strong> y Robótica.</li>
+                            <li>Desarrollo de soluciones web educativas y administración de plataformas.</li>
                         </ul>
                     </div>
 
-                    <div class="relative pl-6 border-l-2 border-slate-100">
+                    <div class="relative pl-5 border-l-2 border-slate-100">
                         <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-200 border-2 border-white"></div>
-                        <div class="flex justify-between items-start mb-1">
-                            <h4 class="font-bold text-slate-800">Investigación & Divulgación Histórica</h4>
-                            <span class="text-[10px] text-slate-400 uppercase">Proyectos Culturales</span>
+                        <div class="flex justify-between items-start mb-0.5">
+                            <h4 class="font-bold text-slate-800 text-sm">Docencia en Historia & Historia del Arte</h4>
+                            <span class="text-[9px] text-slate-400 uppercase tracking-tighter">Varios Niveles</span>
                         </div>
-                        <p class="text-xs text-slate-600">Ponencias sobre leyes sociales y análisis de contextos históricos latinoamericanos. Experiencia en la comunicación de contenidos complejos para audiencias diversas.</p>
+                        <p class="text-[11px] text-slate-600">Desempeño en Liceo N°1, N°2 y Escuela Agraria. Enseñanza con metodologías activas, investigación histórica y análisis de contextos culturales.</p>
                     </div>
 
-                    <div class="relative pl-6 border-l-2 border-slate-100">
+                    <div class="relative pl-5 border-l-2 border-slate-100">
                         <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-slate-200 border-2 border-white"></div>
-                        <div class="flex justify-between items-start mb-1">
-                            <h4 class="font-bold text-slate-800">Consultor en Tecnología Educativa</h4>
-                            <span class="text-[10px] text-slate-400 uppercase">UTU / Ceibal</span>
+                        <div class="flex justify-between items-start mb-0.5">
+                            <h4 class="font-bold text-slate-800 text-sm">Consultor en Tecnología & Educación</h4>
+                            <span class="text-[9px] text-slate-400 uppercase tracking-tighter">Proyectos Digitales</span>
                         </div>
-                        <p class="text-xs text-slate-600">Asesoramiento técnico en herramientas digitales y pensamiento computacional, enfocado en la resolución de problemas y optimización de procesos.</p>
+                        <p class="text-[11px] text-slate-600">Asesoramiento técnico en herramientas digitales, pensamiento computacional e implementación de IA para la optimización de procesos y servicios.</p>
                     </div>
                 </div>
             </section>
 
             <!-- Formación Académica -->
-            <section class="mb-10">
-                <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2 mb-6">
-                    <i class="fas fa-graduation-cap text-indigo-600"></i> Formación Académica
+            <section class="mb-6">
+                <h3 class="text-md font-bold text-slate-900 flex items-center gap-2 mb-4">
+                    <i class="fas fa-graduation-cap text-indigo-600 text-sm"></i> Formación Académica
                 </h3>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <div class="p-3 bg-slate-50 rounded-lg border-l-4 border-indigo-600">
-                        <h4 class="font-bold text-sm text-slate-800 uppercase">Lic. en Pedagogía</h4>
-                        <p class="text-[11px] text-slate-500">Egreso: 2025 | MEC (Ministerio de Ed. y Cultura)</p>
-                        <p class="text-[10px] text-indigo-600 font-bold mt-1 tracking-tight italic">Egresado</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    <div class="p-2.5 bg-slate-50 rounded-lg border-l-4 border-indigo-600">
+                        <h4 class="font-bold text-xs text-slate-800 uppercase">Lic. en Pedagogía</h4>
+                        <p class="text-[10px] text-slate-500">Egreso: 2025 | MEC (Uruguay)</p>
+                        <p class="text-[9px] text-indigo-600 font-bold mt-1 italic">Egresado</p>
                     </div>
-                    <div class="p-3 bg-slate-50 rounded-lg border-l-4 border-indigo-400">
-                        <h4 class="font-bold text-sm text-slate-800 uppercase">Profesorado de Historia</h4>
-                        <p class="text-[11px] text-slate-500">CeRP del Litoral (Salto)</p>
-                        <p class="text-[10px] text-indigo-600 font-bold mt-1 tracking-tight italic">Egresado • Promedio: 90,47</p>
+                    <div class="p-2.5 bg-slate-50 rounded-lg border-l-4 border-indigo-400">
+                        <h4 class="font-bold text-xs text-slate-800 uppercase">Profesorado de Historia</h4>
+                        <p class="text-[10px] text-slate-500">CeRP del Litoral (Salto)</p>
+                        <p class="text-[9px] text-indigo-600 font-bold mt-1 italic">Egresado • Promedio: 90,47</p>
                     </div>
-                    <div class="p-3 bg-slate-50 rounded-lg border-l-4 border-slate-300">
-                        <h4 class="font-bold text-sm text-slate-800 uppercase">Relaciones Laborales</h4>
-                        <p class="text-[11px] text-slate-500">UDELAR | En curso</p>
+                    <div class="p-2.5 bg-slate-50 rounded-lg border-l-4 border-slate-300">
+                        <h4 class="font-bold text-xs text-slate-800 uppercase">Relaciones Laborales</h4>
+                        <p class="text-[10px] text-slate-500">UDELAR | En curso</p>
                     </div>
-                    <div class="p-3 bg-slate-50 rounded-lg border-l-4 border-slate-300">
-                        <h4 class="font-bold text-sm text-slate-800 uppercase">Desarrollo de Software</h4>
-                        <p class="text-[11px] text-slate-500">Jóvenes a Programar | Ceibal</p>
+                    <div class="p-2.5 bg-slate-50 rounded-lg border-l-4 border-slate-300">
+                        <h4 class="font-bold text-xs text-slate-800 uppercase">Desarrollo de Software</h4>
+                        <p class="text-[10px] text-slate-500">Jóvenes a Programar | Ceibal</p>
                     </div>
                 </div>
             </section>
 
             <!-- Aptitudes -->
             <section>
-                <h3 class="text-lg font-bold text-slate-900 flex items-center gap-2 mb-4">
-                    <i class="fas fa-star text-indigo-600"></i> Competencias Destacadas
+                <h3 class="text-md font-bold text-slate-900 flex items-center gap-2 mb-3">
+                    <i class="fas fa-star text-indigo-600 text-sm"></i> Competencias Destacadas
                 </h3>
-                <div class="grid grid-cols-2 md:grid-cols-3 gap-y-3 text-xs text-slate-600">
-                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-500"></i> Gestión Cultural</div>
-                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-500"></i> Atención al Público</div>
-                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-500"></i> Liderazgo de Equipos</div>
-                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-500"></i> Desarrollo Web & IA</div>
-                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-500"></i> Resolución de Conflictos</div>
-                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-500"></i> Análisis de Datos</div>
+                <div class="grid grid-cols-2 gap-y-2 text-[10.5px] text-slate-600">
+                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-500 text-[9px]"></i> Gestión Cultural & Turismo</div>
+                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-500 text-[9px]"></i> Atención al Público</div>
+                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-500 text-[9px]"></i> Liderazgo de Equipos</div>
+                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-500 text-[9px]"></i> Desarrollo Web & IA</div>
+                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-500 text-[9px]"></i> Resolución de Conflictos</div>
+                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-500 text-[9px]"></i> Comunicación Estratégica</div>
                 </div>
             </section>
 
@@ -230,8 +229,8 @@
     </div>
 
     <!-- Footer Simple -->
-    <footer class="max-w-5xl mx-auto mt-6 text-center text-slate-400 text-[10px] pb-10">
-        <p>Enzo Román Celada • Artigas, Uruguay • Disponibilidad para traslado</p>
+    <footer class="max-w-5xl mx-auto mt-4 text-center text-slate-400 text-[9px] pb-4">
+        <p>Enzo Román Celada • Artigas, Uruguay • Disponibilidad para traslado nacional</p>
     </footer>
 
 </body>
